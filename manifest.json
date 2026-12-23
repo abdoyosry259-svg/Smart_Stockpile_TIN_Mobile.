@@ -1,0 +1,21 @@
+{
+  "name": "Smart Stockpile TIN v16 Exact",
+  "short_name": "Smart TIN v16",
+  "description": "Offline Civil-Grade Stockpile & Earthworks TIN Surveying Suite (99.96% Civil 3D Match)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08131f",
+  "theme_color": "#0b1f33",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
